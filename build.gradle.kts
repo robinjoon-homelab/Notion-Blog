@@ -10,7 +10,7 @@ import java.util.Properties
 plugins {
     kotlin("jvm") version "2.3.21"
     kotlin("plugin.spring") version "2.3.21"
-    id("org.springframework.boot") version "4.1.1"
+    id("org.springframework.boot") version "4.1.3"
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
     id("org.asciidoctor.jvm.convert") version "4.0.5"
     id("dev.detekt") version "2.0.0-alpha.6"
@@ -53,7 +53,7 @@ dependencies {
     implementation("org.jetbrains.exposed:exposed-java-time:$exposedVersion")
     implementation("org.jetbrains.exposed:exposed-json:$exposedVersion")
 
-    runtimeOnly("org.postgresql:postgresql")
+    runtimeOnly("org.postgresql:postgresql:42.7.15")
     runtimeOnly("org.flywaydb:flyway-database-postgresql")
     runtimeOnly("org.webjars.npm:katex:0.17.0")
 
