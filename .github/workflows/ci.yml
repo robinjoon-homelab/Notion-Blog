@@ -107,7 +107,9 @@ jobs:
 
   deploy:
     name: Publish and request deployment
+    # homelab-apps handles production deployment.
     if: >-
+      false &&
       needs.verify.outputs.deployable == 'true' &&
       (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
       (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
